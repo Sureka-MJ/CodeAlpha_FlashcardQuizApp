@@ -1,0 +1,228 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    font-family: Arial, sans-serif;
+    background: #f3f5fb;
+    color: #222;
+}
+
+.app {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+header h1 {
+    color: #5146c8;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #666;
+}
+
+.quiz, .manage {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 18px #0000000c;
+}
+
+.progress {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #e8e7f5;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0;
+    background: #6558d3;
+    transition: width 0.3s;
+}
+
+.flashcard {
+    min-height: 220px;
+    padding: 28px 20px;
+    border: 1px solid #e4e1fa;
+    border-radius: 12px;
+    background: #faf9ff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow-wrap: anywhere;
+}
+
+#cardLabel {
+    color: #6558d3;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.flashcard h2 {
+    font-size: 23px;
+    line-height: 1.5;
+}
+
+#answer {
+    color: #5146c8;
+    font-size: 18px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    background: #ececf4;
+    color: #333;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.primary {
+    background: #6558d3;
+    color: white;
+}
+
+#showAnswerBtn {
+    width: 100%;
+    margin: 18px 0;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.navigation button {
+    flex: 1;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.manage h2 {
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font: inherit;
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#cardList {
+    margin-top: 20px;
+}
+
+.card-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.card-item p {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.card-actions button {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+.delete-btn {
+    background: #ffe8e8;
+    color: #b42323;
+}
+
+.empty {
+    color: #777;
+    text-align: center;
+    padding: 20px 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .quiz, .manage {
+        padding: 18px;
+    }
+
+    .flashcard h2 {
+        font-size: 20px;
+    }
+
+    .card-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
